@@ -1,0 +1,23 @@
+          SyPoint POS          
+=======================================
+
+Transaction #: TXN-000240
+Date         : Dec 19, 2025
+Time         : 04:56 PM
+Cashier      : JUAN DELA CRUZ
+
+---------------------------------------
+Item                   Qty   Amount
+---------------------------------------
+Nova Multigrain          1    PHP 35.00
+---------------------------------------
+Subtotal           PHP 35.00
+Tax (12%)          PHP 4.20
+=======================================
+TOTAL              PHP 39.20
+Payment            CASH
+Tendered           PHP 40.00
+Change             PHP 0.80
+
+           Thank You!           
+         Come Again Soon         
